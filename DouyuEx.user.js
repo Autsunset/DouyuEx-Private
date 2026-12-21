@@ -2,7 +2,7 @@
 // @name         DouyuEx-斗鱼直播间增强插件
 // @namespace    https://github.com/qianjiachun
 // @icon         data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iMTA4cHgiIGhlaWdodD0iMTA4cHgiIHZpZXdCb3g9IjAgMCAxMDggMTA4IiB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiPgogICAgPHRpdGxlPueyvueBteeQgzwvdGl0bGU+CiAgICA8ZyBpZD0i6aG16Z2iLTEiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPgogICAgICAgIDxnIGlkPSLnsr7ngbXnkIMiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAuODMwNzY5LCAwLjgzMDc2OSkiIGZpbGwtcnVsZT0ibm9uemVybyI+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik01My4xNjkyMzA3LDEwNi4zMzg0NjEgQzIzLjgyNzY5MjIsMTA2LjMzODQ2MSAwLDgyLjUxMDc2OTIgMCw1My4xNjkyMzA3IEMwLDUxLjAwMzA3NjkgMS43NzIzMDc3NSw0OS4yMzA3NjkyIDMuOTM4NDYxNSw0OS4yMzA3NjkyIEwzMy40NzY5MjMsNDkuMjMwNzY5MiBDMzUuNjQzMDc2OSw0OS4yMzA3NjkyIDM3LjQxNTM4NDUsNTEuMDAzMDc3IDM3LjQxNTM4NDYsNTMuMTY5MjMwNyBDMzcuNDE1Mzg0Niw2MS44MzM4NDYxIDQ0LjUwNDYxNTQsNjguOTIzMDc2OSA1My4xNjkyMzA3LDY4LjkyMzA3NjkgQzYxLjgzMzg0NjEsNjguOTIzMDc2OSA2OC45MjMwNzY5LDYxLjgzMzg0NjEgNjguOTIzMDc2OSw1My4xNjkyMzA3IEM2OC45MjMwNzY5LDUxLjAwMzA3NjkgNzAuNjk1Mzg0Niw0OS4yMzA3NjkyIDcyLjg2MTUzODUsNDkuMjMwNzY5MiBMMTAyLjQsNDkuMjMwNzY5MiBDMTA0LjU2NjE1NCw0OS4yMzA3NjkyIDEwNi4zMzg0NjEsNTEuMDAzMDc3IDEwNi4zMzg0NjEsNTMuMTY5MjMwNyBDMTA2LjMzODQ2MSw4Mi41MTA3NjkyIDgyLjUxMDc2OTIsMTA2LjMzODQ2MSA1My4xNjkyMzA3LDEwNi4zMzg0NjEgWiIgaWQ9Iui3r+W+hCIgZmlsbD0iIzMzMzYzQSI+PC9wYXRoPgogICAgICAgICAgICA8cGF0aCBkPSJNOC4wNzM4NDYxMiw1Ny4xMDc2OTIyIEMxMC4wNDMwNzY5LDgwLjI0NjE1MzcgMjkuNTM4NDYxNSw5OC40NjE1Mzg1IDUzLjE2OTIzMDcsOTguNDYxNTM4NSBDNzYuOCw5OC40NjE1Mzg1IDk2LjI5NTM4NDYsODAuMjQ2MTUzOSA5OC4yNjQ2MTU0LDU3LjEwNzY5MjIgTDc2LjUwNDYxNTQsNTcuMTA3NjkyMiBDNzQuNjMzODQ2MSw2OC4yMzM4NDYxIDY0Ljg4NjE1MzksNzYuOCA1My4xNjkyMzA3LDc2LjggQzQxLjQ1MjMwNzYsNzYuOCAzMS43MDQ2MTU0LDY4LjIzMzg0NjEgMjkuODMzODQ2MSw1Ny4xMDc2OTIyIEw4LjA3Mzg0NjEyLDU3LjEwNzY5MjIgWiIgaWQ9Iui3r+W+hCIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPgogICAgICAgICAgICA8cGF0aCBkPSJNNTMuMTY5MjMwOCwzLjkzODQ2MTUgQzI1Ljk5Mzg0NjEsMy45Mzg0NjE1IDMuOTM4NDYxNSwyNS45OTM4NDYxIDMuOTM4NDYxNSw1My4xNjkyMzA3IEwzMy40NzY5MjMsNTMuMTY5MjMwNyBDMzMuNDc2OTIzLDQyLjMzODQ2MTUgNDIuMzM4NDYxNSwzMy40NzY5MjMgNTMuMTY5MjMwOCwzMy40NzY5MjMgQzY0LDMzLjQ3NjkyMyA3Mi44NjE1Mzg1LDQyLjMzODQ2MTUgNzIuODYxNTM4NSw1My4xNjkyMzA3IEwxMDIuNCw1My4xNjkyMzA3IEMxMDIuNCwyNS45OTM4NDYxIDgwLjM0NDYxNTQsMy45Mzg0NjE1IDUzLjE2OTIzMDgsMy45Mzg0NjE1IFoiIGlkPSLot6/lvoQiIGZpbGw9IiNENjA5MDkiPjwvcGF0aD4KICAgICAgICAgICAgPHBhdGggZD0iTTEwMi40LDU3LjEwNzY5MjIgTDcyLjg2MTUzODUsNTcuMTA3NjkyMiBDNzAuNjk1Mzg0Niw1Ny4xMDc2OTIyIDY4LjkyMzA3Nyw1NS4zMzUzODQ1IDY4LjkyMzA3NjksNTMuMTY5MjMwNyBDNjguOTIzMDc2OSw0NC41MDQ2MTU0IDYxLjgzMzg0NjEsMzcuNDE1Mzg0NiA1My4xNjkyMzA3LDM3LjQxNTM4NDYgQzQ0LjUwNDYxNTQsMzcuNDE1Mzg0NiAzNy40MTUzODQ2LDQ0LjUwNDYxNTQgMzcuNDE1Mzg0Niw1My4xNjkyMzA3IEMzNy40MTUzODQ2LDU1LjMzNTM4NDYgMzUuNjQzMDc2OSw1Ny4xMDc2OTIyIDMzLjQ3NjkyMyw1Ny4xMDc2OTIyIEwzLjkzODQ2MTUsNTcuMTA3NjkyMiBDMS43NzIzMDc2Miw1Ny4xMDc2OTIyIDAsNTUuMzM1Mzg0NSAwLDUzLjE2OTIzMDcgQzAsMjMuODI3NjkyMiAyMy44Mjc2OTIzLDAgNTMuMTY5MjMwNywwIEM4Mi41MTA3NjkyLDAgMTA2LjMzODQ2MSwyMy44Mjc2OTIyIDEwNi4zMzg0NjEsNTMuMTY5MjMwNyBDMTA2LjMzODQ2MSw1NS4zMzUzODQ2IDEwNC41NjYxNTQsNTcuMTA3NjkyMiAxMDIuNCw1Ny4xMDc2OTIyIFoiIGlkPSLot6/lvoQiIGZpbGw9IiMzMzM2M0EiPjwvcGF0aD4KICAgICAgICAgICAgPHBhdGggZD0iTTc2LjUwNDYxNTQsNDkuMjMwNzY5MyBMOTguMzYzMDc2OSw0OS4yMzA3NjkzIEM5Ni4yOTUzODQ2LDI2LjA5MjMwNzYgNzYuOCw3Ljg3NjkyMyA1My4xNjkyMzA3LDcuODc2OTIzIEMyOS41Mzg0NjE1LDcuODc2OTIzIDEwLjA0MzA3NjksMjYuMDkyMzA3NiA4LjA3Mzg0NjEyLDQ5LjIzMDc2OTMgTDI5LjkzMjMwNzYsNDkuMjMwNzY5MyBDMzEuNzA0NjE1NCwzOC4xMDQ2MTU0IDQxLjQ1MjMwNzYsMjkuNTM4NDYxNSA1My4xNjkyMzA3LDI5LjUzODQ2MTUgQzY0Ljg4NjE1MzksMjkuNTM4NDYxNSA3NC42MzM4NDYxLDM4LjEwNDYxNTQgNzYuNTA0NjE1NCw0OS4yMzA3NjkzIEw3Ni41MDQ2MTU0LDQ5LjIzMDc2OTMgWiIgaWQ9Iui3r+W+hCIgZmlsbD0iI0Q2MDkwOSI+PC9wYXRoPgogICAgICAgICAgICA8cGF0aCBkPSJNNTMuMTY5MjMwNyw3Ni44IEM0MC4xNzIzMDc2LDc2LjggMjkuNTM4NDYxNSw2Ni4xNjYxNTM5IDI5LjUzODQ2MTUsNTMuMTY5MjMwNyBDMjkuNTM4NDYxNSw0MC4xNzIzMDc2IDQwLjE3MjMwNzYsMjkuNTM4NDYxNSA1My4xNjkyMzA3LDI5LjUzODQ2MTUgQzY2LjE2NjE1MzksMjkuNTM4NDYxNSA3Ni44LDQwLjE3MjMwNzYgNzYuOCw1My4xNjkyMzA3IEM3Ni44LDY2LjE2NjE1MzkgNjYuMTY2MTUzOSw3Ni44IDUzLjE2OTIzMDcsNzYuOCBaIiBpZD0i6Lev5b6EIiBmaWxsPSIjMzMzNjNBIj48L3BhdGg+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik01My4xNjkyMzA3LDM3LjQxNTM4NDYgQzQ0LjUwNDYxNTQsMzcuNDE1Mzg0NiAzNy40MTUzODQ2LDQ0LjUwNDYxNTQgMzcuNDE1Mzg0Niw1My4xNjkyMzA3IEMzNy40MTUzODQ2LDYxLjgzMzg0NjEgNDQuNTA0NjE1NCw2OC45MjMwNzY5IDUzLjE2OTIzMDcsNjguOTIzMDc2OSBDNjEuODMzODQ2MSw2OC45MjMwNzY5IDY4LjkyMzA3NjksNjEuODMzODQ2MSA2OC45MjMwNzY5LDUzLjE2OTIzMDcgQzY4LjkyMzA3NjksNDQuNTA0NjE1NCA2MS44MzM4NDYxLDM3LjQxNTM4NDYgNTMuMTY5MjMwNywzNy40MTUzODQ2IEw1My4xNjkyMzA3LDM3LjQxNTM4NDYgWiIgaWQ9Iui3r+W+hCIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPgogICAgICAgICAgICA8cGF0aCBkPSJNNDMuMzIzMDc2OSw1My4xNjkyMzA3IEM0My4zMjMwNzY5LDU4LjYwNzExMTQgNDcuNzMxMzUwMSw2My4wMTUzODQ2IDUzLjE2OTIzMDcsNjMuMDE1Mzg0NiBDNTguNjA3MTExNCw2My4wMTUzODQ2IDYzLjAxNTM4NDYsNTguNjA3MTExNCA2My4wMTUzODQ2LDUzLjE2OTIzMDcgQzYzLjAxNTM4NDYsNDcuNzMxMzUwMSA1OC42MDcxMTE0LDQzLjMyMzA3NjkgNTMuMTY5MjMwNyw0My4zMjMwNzY5IEM0Ny43MzEzNTAxLDQzLjMyMzA3NjkgNDMuMzIzMDc2OSw0Ny43MzEzNTAxIDQzLjMyMzA3NjksNTMuMTY5MjMwNyBaIiBpZD0i6Lev5b6EIiBmaWxsPSIjMzMzNjNBIj48L3BhdGg+CiAgICAgICAgPC9nPgogICAgPC9nPgo8L3N2Zz4=
-// @version      2026.12.21.1
+// @version      2026.12.21.2
 // @description  自用维护版，手动更新。弹幕循环发送 一键续牌 查看真实人数/查看主播数据 已播时长 一键签到(直播间/车队/鱼吧/客户端) 一键领取鱼粮(宝箱/气泡/任务) 一键寻宝 送出指定数量的礼物 一键清空背包 屏蔽广告 调节弹幕大小 同屏画中画/多直播间小窗观看/可在斗鱼看多个平台直播 获取真实直播流地址 自动抢礼物红包 背包信息扩展 简洁模式 夜间模式 开播提醒 幻神模式 关键词回复 关键词禁言 自动谢礼物 自动抢宝箱 弹幕右键信息扩展 防止下播自动跳转 影院模式 直播时间流控制 弹幕投票 直播滤镜 直播音频流 账号多开/切换 显示粉丝牌获取日期 月消费数据显示 弹幕时速 相机截图录制gif 全景播放器 斗鱼视频下载/弹幕ass下载 直播画面局部缩放 全站抽奖信息 直播音效增强 阻止P2P上传 显示贡献榜贡献值 恢复弹幕显示 斗鱼视频弹幕高能进度条 检测弹幕是否发送成功 查看主播配置信息 自动网页全屏 自动最高画质 弹幕无限收藏 收藏弹幕搜索 支持弹幕带图片 屏蔽弹幕背景 弹幕+1 房间VIP到期提醒 自动钓鱼 防止自动暂停直播 恢复已关闭鱼吧 弹幕小尾巴 屏蔽重复弹幕 画质增强 画中画增强
 // @author       小淳
 // @match			*://*.douyu.com/0*
@@ -405,6 +405,7 @@ function s() {
       "color:rgb(255,121,35);font-size:20px;font-weight:bold;",
       "color:red;font-size:16px;"
     ),
+    GM_registerMenuCommand("清空背包", clearBackpack),
     GM_registerMenuCommand("重置所有设置", () => {
       (async () => {
         if (
@@ -448,6 +449,7 @@ function s() {
         }
       })();
     }));
+  installBackpackTools();
   {
     let e = setInterval(() => {
       w([".Header-follow-content", "#js-backpack-enter"]) &&
@@ -722,99 +724,6 @@ function l() {
             }
         }));
     }, 1e3);
-  }
-  {
-    let o = w([".BackpackButton", "#js-backpack-enter"]);
-    o &&
-      o.addEventListener("click", function () {
-        (setTimeout(() => {
-          et && (et.closeHook(), (et = null));
-          let t = document.querySelectorAll(".ToolbarBackpack-giftItem").length;
-          et = new q(".BackpackExpandPanel-giftListWrap", !0, (e) => {
-            t != document.querySelectorAll(".ToolbarBackpack-giftItem").length && (o.click(), o.click());
-          });
-        }, 500),
-          clearTimeout($e),
-          ($e = setTimeout(() => {
-            let c = !!document.getElementsByClassName("BackpackExpandPanel")[0];
-            w([".Backpack.JS_Backpack", ".BackpackExpandPanel"]) &&
-              qo(Et, (n) => {
-                var a = n.data.list.length;
-                if (0 < a) {
-                  let t = 0,
-                    o = 0;
-                  for (let e = 0; e < a; e++) {
-                    var i = ((e) => {
-                        for (var t of e) {
-                          let e = [];
-                          if (0 < (e = "string" == typeof t ? document.querySelectorAll(t) : t).length)
-                            return e;
-                        }
-                        return [];
-                      })([".Backpack-prop", ".ToolbarBackpack-giftItem"])[e],
-                      r = n.data.list[e].isValuable,
-                      A = n.data.list[e].expiry,
-                      s = n.data.list[e].price,
-                      l = n.data.list[e].intimate,
-                      d = n.data.list[e].count,
-                      r =
-                        ("1" == r && (t += Number(s) * Number(d)),
-                        (o += Number(l) * Number(d)),
-                        document.createElement("div"));
-                    ((r.className = "bag-info"),
-                      c && ((r.style.left = "8px"), (r.style.bottom = "auto")),
-                      (r.innerHTML = A - 1),
-                      i.insertBefore(r, i.childNodes[0]));
-                  }
-                  var e = w([".BackpackHeader-extInfo", ".BackpackExpandPanel-backpackHeader"]);
-                  (c
-                    ? (e.innerHTML =
-                        e.innerHTML +
-                        `<span style="width: 100%;display: flex;justify-content: space-between;align-items: center;flex: 1;margin-left: 12px;">
-                                <span>
-                                    <span>总价值:</span>
-                                    <span>￥${String(Number(t / 100).toFixed(2))}</span>
-                                    <span>总亲密度:</span>
-                                    <span>${String(o)}</span>
-                                </span>
-                                <span class="bag-button" id="Backpack__clearbag" style="background: rgb(70, 171, 255) !important;color: white !important;">清空背包</span>
-                            </span>`)
-                    : (e.innerHTML =
-                        '<span style="float: left">总价值：' +
-                        String(Number(t / 100).toFixed(2)) +
-                        " 总亲密度：" +
-                        String(o) +
-                        '<span class="bag-button" id="Backpack__clearbag">清空背包</span></span>' +
-                        e.innerHTML),
-                    document.getElementById("Backpack__clearbag").addEventListener("click", () => {
-                      1 == confirm("确认清空？") &&
-                        (Bt("【清空背包】执行中...", "info"),
-                        qo(Et, (e) => {
-                          (async (n, a) => {
-                            var t = n.data.list.length;
-                            if (0 < t) {
-                              for (let e = 0; e < t; e++) {
-                                let t = n.data.list[e].id,
-                                  o = n.data.list[e].count;
-                                if (0 < Object.keys(n.data.list[e].batchInfo).length)
-                                  await u(100).then(() => {
-                                    pn(t, o, a);
-                                  });
-                                else
-                                  for (let e = 0; e < o; e++)
-                                    await u(100).then(() => {
-                                      pn(t, 1, a);
-                                    });
-                              }
-                              Bt("【清空背包】执行完毕！", "success");
-                            } else Bt("背包礼物为空", "error");
-                          })(e, Et);
-                        }));
-                    }));
-                }
-              });
-          }, 500)));
-      });
   }
   (((a = document.createElement("button")).type = "button"),
     (a.className = "ex-panel__icon ex-panel__arena"),
@@ -3098,17 +3007,17 @@ function l() {
       }
     }),
     document.getElementById("extool__clearbag_showid").addEventListener("click", function () {
-      qo(Et, (t) => {
-        var o = t.data.list.length;
+      readBackpack(Et).then(gifts => {
+        var o = gifts.length;
         if (0 < o) {
           for (let e = 0; e < o; e++) {
-            var n = t.data.list[e].id,
-              a = t.data.list[e].name;
+            var n = gifts[e].id,
+              a = gifts[e].name;
             console.log("【" + a + "】 id:" + n);
           }
           Bt("请按F12到控制台(console)查看背包礼物id", "success");
         } else Bt("背包礼物为空", "error");
-      });
+      }).catch(error => Bt(error.message, "error"));
     }),
     (A = ""),
     (A =
@@ -3635,36 +3544,7 @@ function l() {
     A.insertBefore(a, A.childNodes[0]),
     document.getElementsByClassName("fans-continue")[0].addEventListener("click", function () {
       const button = this;
-      if (button.dataset.running) return;
-
-      // 脚本猫沙箱中的 fetch 可能丢失 Window 上下文。送礼请求只提交一次。
-      function requestDouyu(path, { data, html = false } = {}) {
-        const headers = { Referer: "https://www.douyu.com/" + Et };
-        if (data) headers["Content-Type"] = "application/x-www-form-urlencoded";
-        return new Promise((resolve, reject) => {
-          GM_xmlhttpRequest({
-            method: data ? "POST" : "GET",
-            url: "https://www.douyu.com" + path,
-            headers,
-            data,
-            anonymous: false,
-            timeout: 12000,
-            onload(response) {
-              if (response.status !== 200) return reject(new Error("HTTP " + response.status));
-              const text = response.responseText ?? response.response;
-              if (html) return resolve(text);
-              try {
-                resolve(JSON.parse(text));
-              } catch {
-                reject(new Error("斗鱼响应格式异常，请检查登录状态"));
-              }
-            },
-            onerror: () => reject(new Error("请求失败，请检查网络")),
-            ontimeout: () => reject(new Error("请求超时")),
-            onabort: () => reject(new Error("请求已取消"))
-          });
-        });
-      }
+      if (button.dataset.running || clearingBackpack) return;
 
       Bs.prompt({
         title: "一键续牌 V4 · 每间根数（0 均分全部）",
@@ -3673,17 +3553,9 @@ function l() {
         defaultValue: localStorage.getItem("ExSave_FansContinue") ?? "1",
         contentColor: "rgb(51,51,51)",
         async onConfirm(value) {
-          if (value == null || button.dataset.running) return;
+          if (value == null || button.dataset.running || clearingBackpack) return;
           button.dataset.running = "1";
-          document.getElementById("ex-renew-status")?.remove();
-          const status = document.createElement("div");
-          status.id = "ex-renew-status";
-          status.setAttribute("role", "status");
-          status.style.cssText =
-            "position:fixed;top:12%;left:50%;transform:translateX(-50%);z-index:2147483647;" +
-            "max-width:80vw;padding:12px 18px;background:#222;color:#fff;font:15px/1.6 sans-serif;" +
-            "border-radius:8px;box-shadow:0 3px 14px #0004;overflow-wrap:anywhere";
-          (document.fullscreenElement || document.body).appendChild(status);
+          const status = createGiftStatus();
           let stage = "检查输入";
           try {
             const requested = Number(value);
@@ -3693,13 +3565,7 @@ function l() {
             stage = "读取背包";
             status.textContent = "一键续牌 · 正在读取背包…";
             localStorage.setItem("ExSave_FansContinue", String(requested));
-            if (!/^[1-9]\d*$/.test(Et)) throw new Error("未识别直播间，请刷新页面");
-            const bag = await requestDouyu("/japi/prop/backpack/web/v5?rid=" + Et);
-            if (Number(bag?.error ?? 0) !== 0) {
-              throw new Error((bag.msg || "接口错误") + "（" + bag.error + "）");
-            }
-            const gifts = bag?.data?.list;
-            if (!Array.isArray(gifts)) throw new Error("未获取到背包列表");
+            const gifts = await readBackpack(Et);
             if (!gifts.length) throw new Error("背包礼物为空");
             const stock = new Map();
             let available = 0;
@@ -3763,11 +3629,8 @@ function l() {
                 needed -= amount;
                 await u(250);
                 try {
-                  const result = await requestDouyu("/japi/prop/donate/mainsite/v1", {
-                    data: propDonationForm(id, amount, roomId)
-                  });
-                  const ok = result.error == null ? result.msg === "success" : String(result.error) === "0";
-                  if (ok) {
+                  const result = await pn(id, amount, roomId);
+                  if (giftAccepted(result)) {
                     delivered += amount;
                   } else {
                     firstError ||= "房间 " + roomId + "：" + (result.msg || "错误码 " + result.error);
@@ -3802,9 +3665,7 @@ function l() {
             status.textContent = "一键续牌 · " + stage + "失败：" + error.message;
           } finally {
             delete button.dataset.running;
-            status.title = "点击关闭";
-            status.style.cursor = "pointer";
-            status.onclick = () => status.remove();
+            allowDismissGiftStatus(status);
           }
         }
       });
@@ -12589,8 +12450,6 @@ function _e() {
         }));
     }));
 }
-let $e,
-  et = null;
 let tt = [],
   ot = [],
   nt = 0,
@@ -13431,20 +13290,199 @@ function So() {
       });
   });
 }
-function qo(e, t) {
-  fetch("https://www.douyu.com/japi/prop/backpack/web/v5?rid=" + e, {
-    method: "GET",
-    mode: "no-cors",
-    credentials: "include",
-    headers: { "Content-Type": "application/x-www-form-urlencoded" }
-  })
-    .then((e) => e.json())
-    .then((e) => {
-      t(e);
-    })
-    .catch((e) => {
-      console.log("请求失败!", e);
+// 背包和续牌共用脚本管理器的请求通道，避免沙箱里的 fetch 调用丢失上下文。
+function requestDouyu(path, { data, html = false } = {}) {
+  const headers = { Referer: "https://www.douyu.com/" + Et };
+  if (data) headers["Content-Type"] = "application/x-www-form-urlencoded";
+  return new Promise((resolve, reject) => {
+    GM_xmlhttpRequest({
+      method: data ? "POST" : "GET",
+      url: "https://www.douyu.com" + path,
+      headers,
+      data,
+      anonymous: false,
+      timeout: 12000,
+      onload(response) {
+        if (response.status !== 200) return reject(new Error("HTTP " + response.status));
+        const text = response.responseText ?? response.response;
+        if (html) return resolve(text);
+        try {
+          resolve(JSON.parse(text));
+        } catch {
+          reject(new Error("斗鱼响应格式异常，请检查登录状态"));
+        }
+      },
+      onerror: () => reject(new Error("请求失败，请检查网络")),
+      ontimeout: () => reject(new Error("请求超时")),
+      onabort: () => reject(new Error("请求已取消"))
     });
+  });
+}
+
+async function readBackpack(roomId) {
+  if (!/^[1-9]\d*$/.test(roomId)) throw new Error("未识别直播间，请刷新页面");
+  const bag = await requestDouyu("/japi/prop/backpack/web/v5?rid=" + roomId);
+  if (Number(bag?.error ?? 0) !== 0) {
+    throw new Error((bag.msg || "接口错误") + "（" + bag.error + "）");
+  }
+  if (!Array.isArray(bag?.data?.list)) throw new Error("未获取到背包列表");
+  return bag.data.list;
+}
+
+function createGiftStatus() {
+  document.getElementById("ex-renew-status")?.remove();
+  const status = document.createElement("div");
+  status.id = "ex-renew-status";
+  status.setAttribute("role", "status");
+  status.style.cssText =
+    "position:fixed;top:12%;left:50%;transform:translateX(-50%);z-index:2147483647;" +
+    "max-width:80vw;padding:12px 18px;background:#222;color:#fff;font:15px/1.6 sans-serif;" +
+    "border-radius:8px;box-shadow:0 3px 14px #0004;overflow-wrap:anywhere";
+  (document.fullscreenElement || document.body).appendChild(status);
+  return status;
+}
+
+function allowDismissGiftStatus(status) {
+  status.title = "点击关闭";
+  status.style.cursor = "pointer";
+  status.onclick = () => status.remove();
+}
+
+function giftAccepted(result) {
+  return result.error == null ? result.msg === "success" : String(result.error) === "0";
+}
+
+let clearingBackpack = false;
+async function clearBackpack() {
+  if (clearingBackpack || document.querySelector(".fans-continue[data-running]")) return;
+  const roomId = Et;
+  if (!confirm("确认将背包内全部礼物送给当前直播间 " + roomId + "？")) return;
+  clearingBackpack = true;
+  const status = createGiftStatus();
+  status.textContent = "清空背包 · 正在读取背包…";
+  let sent = 0;
+  let failed = 0;
+  let reason = "";
+  try {
+    const gifts = await readBackpack(roomId);
+    for (const gift of gifts) {
+      let left = Number(gift.count);
+      if (!Number.isSafeInteger(left) || left < 1 || !/^[1-9]\d*$/.test(gift.id)) continue;
+      const batch = Object.keys(gift.batchInfo || {}).length > 0;
+      while (left > 0) {
+        const count = batch ? left : 1;
+        status.textContent = "清空背包 · 已送 " + sent + " 件 · 正在赠送 " + (gift.name || gift.id);
+        await u(100);
+        if (Et !== roomId) throw new Error("已切换房间，停止赠送");
+        const result = await pn(gift.id, count, roomId);
+        if (!giftAccepted(result)) {
+          failed += left;
+          reason ||= result.msg || "赠送失败";
+          break;
+        }
+        sent += count;
+        left -= count;
+      }
+    }
+    status.textContent = "清空背包 · " + (sent || failed ? "已送 " + sent + " 件" : "背包礼物为空") +
+      (failed ? "，未送 " + failed + " 件，" + reason : "");
+    if (!failed) setTimeout(() => status.remove(), 6000);
+  } catch (error) {
+    status.textContent = "清空背包 · 已确认送出 " + sent + " 件，已停止：" + error.message;
+  } finally {
+    clearingBackpack = false;
+    allowDismissGiftStatus(status);
+  }
+}
+
+function installBackpackTools() {
+  const headers = ".BackpackHeader-extInfo, .BackpackExpandPanel-backpackHeader";
+  const items = ".Backpack-prop, .ToolbarBackpack-giftItem";
+  let timer;
+  let revision = 0;
+
+  function mount() {
+    let header = document.querySelector(headers);
+    if (!header) {
+      // 新版面板的类名可能变化，用标题定位，避开弹幕中的同名文本。
+      const title = document.evaluate(
+        "//*[normalize-space(text())='我的背包']", document.body, null, XPathResult.ORDERED_NODE_SNAPSHOT_TYPE, null
+      );
+      for (let i = 0; i < title.snapshotLength; i++) {
+        const node = title.snapshotItem(i);
+        if (!node.closest("#js-barrage-list, .Barrage-listItem, script, style")) {
+          header = node;
+          break;
+        }
+      }
+    }
+    if (!header) return;
+    let tools = header.querySelector(".ex-backpack-tools");
+    if (!tools) {
+      tools = document.createElement("span");
+      tools.className = "ex-backpack-tools";
+      tools.style.cssText = "display:inline-flex;align-items:center;gap:10px;margin-left:10px;vertical-align:middle;white-space:nowrap;font:12px/1.4 sans-serif";
+      const button = document.createElement("button");
+      button.id = "Backpack__clearbag";
+      button.type = "button";
+      button.className = "bag-button";
+      button.textContent = "清空背包";
+      button.style.cssText = "display:inline-block;position:static;height:24px;padding:0 10px;line-height:24px;font-size:12px;border:0;border-radius:12px;cursor:pointer;background:#1581d4!important;color:#fff!important";
+      button.addEventListener("click", event => {
+        event.stopPropagation();
+        clearBackpack();
+      });
+      tools.append(button, document.createElement("span"));
+      header.appendChild(tools);
+    }
+    const current = ++revision;
+    const summary = tools.lastElementChild;
+    readBackpack(Et).then(gifts => {
+      if (!tools.isConnected || current !== revision) return;
+      const panel = header.closest(".Backpack, .BackpackExpandPanel") || header.parentElement;
+      const nodes = panel.querySelectorAll(items);
+      let value = 0;
+      let intimacy = 0;
+      gifts.forEach((gift, index) => {
+        if (String(gift.isValuable) === "1") value += Number(gift.price) * gift.count || 0;
+        intimacy += Number(gift.intimate) * gift.count || 0;
+        const item = nodes[index];
+        if (!item || gift.expiry == null) return;
+        let badge = item.querySelector(".bag-info");
+        if (!badge) {
+          badge = document.createElement("div");
+          badge.className = "bag-info";
+          if (panel.matches(".BackpackExpandPanel")) badge.style.cssText = "left:8px;bottom:auto";
+          item.prepend(badge);
+        }
+        badge.textContent = String(gift.expiry - 1);
+      });
+      summary.textContent = "总价值 ￥" + (value / 100).toFixed(2) + " · 总亲密度 " + intimacy;
+    }).catch(error => {
+      if (current === revision) summary.textContent = error.message;
+    });
+  }
+
+  function schedule() {
+    clearTimeout(timer);
+    timer = setTimeout(mount, 60);
+  }
+  document.addEventListener("click", event => {
+    if (event.target.closest?.(".BackpackButton, #js-backpack-enter")) schedule();
+  }, true);
+  const observer = new MutationObserver(records => {
+    for (const record of records) {
+      for (const node of record.addedNodes) {
+        if (node.nodeType === 1 && (node.matches(headers + ", " + items) || node.querySelector(headers)) ||
+            node.textContent?.includes("我的背包")) {
+          schedule();
+          return;
+        }
+      }
+    }
+  });
+  observer.observe(document.body, { childList: true, subtree: true });
+  schedule();
 }
 function To() {
   return document.getElementById("extool__fullscreen").checked;
@@ -13744,15 +13782,10 @@ function gn() {
 function propDonationForm(propId, propCount, roomId) {
   return new URLSearchParams({ propId, propCount, roomId, bizExt: '{"yzxq":{}}' }).toString();
 }
-async function pn(propId, propCount, roomId) {
-  const response = await fetch("https://www.douyu.com/japi/prop/donate/mainsite/v1", {
-    method: "POST",
-    mode: "no-cors",
-    credentials: "include",
-    headers: { "Content-Type": "application/x-www-form-urlencoded" },
-    body: propDonationForm(propId, propCount, roomId)
+function pn(propId, propCount, roomId) {
+  return requestDouyu("/japi/prop/donate/mainsite/v1", {
+    data: propDonationForm(propId, propCount, roomId)
   });
-  return response.json();
 }
 let un;
 function hn(e) {
@@ -16569,7 +16602,7 @@ function Hi(e) {
     });
   });
 }
-const Ri = "2026.12.21.1";
+const Ri = "2026.12.21.2";
 let Ui = 0,
   Vi = null,
   Xi = null,
