@@ -1,6 +1,8 @@
-# DouyuEx 独立维护版
+# DouyuEx 自用维护版
 
-斗鱼直播间增强脚本，适用于脚本猫（ScriptCat）和油猴（Tampermonkey）。
+本仓库是 DouyuEx 的个人自用维护版，适用于脚本猫（ScriptCat）和油猴（Tampermonkey）。
+
+如仓库中的内容侵犯了您的权利，请通过 [GitHub Issues](https://github.com/Autsunset/DouyuEx-Private/issues) 联系维护者，并指出涉及的内容。我会核实并删除侵权内容。
 
 ## 安装和更新
 
